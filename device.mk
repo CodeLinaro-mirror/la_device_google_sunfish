@@ -888,6 +888,10 @@ PRODUCT_PACKAGES += $(HIDL_WRAPPER)
 PRODUCT_PROPERTY_OVERRIDES += \
 	ro.vendor.build.svn=66
 
+# Set build properties for EMR builds
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.build.version.emergency_base_os="google/sunfish/sunfish:13/TQ3A.230805.001.S1/10786265:user/release-keys"
+
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json
 
